@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css?family=Biryani');
+
+body{
+  background: #212121;
+  font-family: 'Biryani';
+  margin: 0px;
+  padding: 0px;
+  color: #E1E1E1;
+}
+
+nav{
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+    background-color: #1B1B1B;
+    margin-bottom: 25px;
+    padding: 0px;
+}
+
+h1{
+    text-align: center;
+}
+table{
+    width: 100%;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+}
+td{
+    padding: 5px;
+}
+
+thead tr{
+    background: #1B1B1B;
+}
+
+
+tbody tr:hover{
+    background: #272727;
+}
+
+.row{
+    margin: 10px;
+}
+
+.card{
+    background: #272727;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+    
+}
+
+.paper{
+    background-color: #FFF;
+    color: #000;
+    border-radius: 0;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.8);
+    min-height: 800px;
+}
+
+.value{
+    display: inline-block;
+    width: 32px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 2px;
+    padding: 5px;
+    text-align: center;
+
+}
+
+.card-header{
+    background: #1B1B1B;
+}
+
+.front-btn{
+    display: inline-block;
+    width: 250px;
+    height: 250px;
+    padding: 25px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+    text-align: center;
+    color: #E1E1E1;
+    margin: 10px;
+}
+.front-btn:hover{
+    color: #E1E1E1;
+    text-decoration: none;
+    box-shadow: 0px 0px 16px rgba(0,0,0,0.8);
+    background: #272727;
+    transition: 350ms;
+}
+.front-btn img{
+    margin: 10px;
+}
